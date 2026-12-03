@@ -1,0 +1,20 @@
+{
+  "source": "fictional registry extract; not verified",
+  "entities": [
+    {
+      "entity": "Harbor Example Trading",
+      "account": "CASE-A",
+      "registry_id": "SIM-001"
+    },
+    {
+      "entity": "Cedar Example Distribution",
+      "account": "CASE-C",
+      "registry_id": "SIM-003"
+    },
+    {
+      "entity": "Cedar Ex. Dist.",
+      "account": "CASE-C",
+      "registry_id": null
+    }
+  ]
+}

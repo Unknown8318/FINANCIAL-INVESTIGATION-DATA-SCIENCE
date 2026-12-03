@@ -1,0 +1,8 @@
+transaction_id,date,source_account,destination_account,amount_usd,memo
+C001,2025-01-05,CASE-A,CASE-B,1200,supplies
+C002,2025-01-08,CASE-B,CASE-C,300,service
+C003,2025-02-03,CASE-A,CASE-C,5000,inventory
+C004,2025-02-05,CASE-B,CASE-A,200,refund
+C005,2025-03-10,CASE-C,CASE-A,7300,settlement
+C006,2025-03-18,CASE-A,CASE-D,1800,freight
+C007,2025-03-21,CASE-D,CASE-C,2400,services

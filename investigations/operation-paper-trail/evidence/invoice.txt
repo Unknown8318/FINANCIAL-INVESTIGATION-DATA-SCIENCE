@@ -1,0 +1,8 @@
+SIMULATED INVOICE / E-03
+Vendor: Cedar Example Distribution
+Customer: Harbor Example Trading
+Invoice INV-031; dated 2025-02-03
+Inventory: 25 cartons at USD 200 each
+Total due: USD 5000
+Delivery acknowledgement: not attached
+This is a fictional document copy, not proof of delivery.

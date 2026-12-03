@@ -1,0 +1,40 @@
+{
+  "synthetic": true,
+  "unit": "satoshi",
+  "transactions": [
+    {
+      "txid": "L001",
+      "inputs": [
+        {
+          "address": "demo_A",
+          "value": 100000
+        }
+      ],
+      "outputs": [
+        {
+          "address": "demo_B",
+          "value": 65000
+        },
+        {
+          "address": "demo_change",
+          "value": 34000
+        }
+      ]
+    },
+    {
+      "txid": "L002",
+      "inputs": [
+        {
+          "address": "demo_B",
+          "value": 65000
+        }
+      ],
+      "outputs": [
+        {
+          "address": "demo_C",
+          "value": 64000
+        }
+      ]
+    }
+  ]
+}

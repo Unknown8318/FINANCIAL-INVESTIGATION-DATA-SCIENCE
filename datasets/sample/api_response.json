@@ -1,0 +1,17 @@
+{
+  "synthetic": true,
+  "source": "offline registry fixture",
+  "results": [
+    {
+      "entity_id": "E001",
+      "name": "Example Harbor Supplies",
+      "registration_status": "active"
+    },
+    {
+      "entity_id": "E002",
+      "name": "Example Cedar Freight",
+      "registration_status": "active"
+    }
+  ],
+  "next": null
+}

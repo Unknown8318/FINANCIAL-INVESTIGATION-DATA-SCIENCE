@@ -1,0 +1,13 @@
+{
+  "synthetic": true,
+  "source": "training extract",
+  "transfers": [
+    {
+      "id": "W001",
+      "from": "fictional_wallet_1",
+      "to": "fictional_wallet_2",
+      "amount_units": 6000
+    }
+  ],
+  "account_link": "Unverified claim in investigator note; no corroborating evidence."
+}
