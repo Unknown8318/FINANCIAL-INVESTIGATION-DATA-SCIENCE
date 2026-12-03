@@ -1,0 +1,551 @@
+[
+  {
+    "term": "AML",
+    "expansion": "Anti-money laundering",
+    "category": "Financial crime",
+    "definition": "Controls intended to detect and prevent laundering of criminal proceeds.",
+    "application": "Review alerts in context; do not infer guilt.",
+    "week": 1,
+    "reference": "https://www.fincen.gov/resources/advisories/overview/"
+  },
+  {
+    "term": "KYC",
+    "expansion": "Know Your Customer",
+    "category": "Compliance",
+    "definition": "Processes for establishing customer identity and understanding the relationship.",
+    "application": "Compare verified account profile to activity.",
+    "week": 1,
+    "reference": "https://www.fincen.gov/resources/advisories/overview/"
+  },
+  {
+    "term": "CDD",
+    "expansion": "Customer due diligence",
+    "category": "Compliance",
+    "definition": "Risk-based understanding and verification of a customer relationship.",
+    "application": "Document expected business activity.",
+    "week": 1,
+    "reference": "https://www.fincen.gov/resources/advisories/overview/"
+  },
+  {
+    "term": "EDD",
+    "expansion": "Enhanced due diligence",
+    "category": "Compliance",
+    "definition": "Additional scrutiny for higher-risk circumstances.",
+    "application": "Seek authorized corroboration.",
+    "week": 1,
+    "reference": "https://www.fincen.gov/resources/advisories/overview/"
+  },
+  {
+    "term": "SAR",
+    "expansion": "Suspicious Activity Report",
+    "category": "Compliance",
+    "definition": "A regulated report of qualifying suspicious activity; rules vary by jurisdiction.",
+    "application": "A classroom alert is not a filing decision.",
+    "week": 1,
+    "reference": "https://www.fincen.gov/resources/advisories/overview/"
+  },
+  {
+    "term": "OSINT",
+    "expansion": "Open-source intelligence",
+    "category": "Intelligence",
+    "definition": "Systematic collection and evaluation of publicly available information.",
+    "application": "Check provenance of public filings.",
+    "week": 11,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "Beneficial ownership",
+    "expansion": "Beneficial ownership",
+    "category": "Financial crime",
+    "definition": "The natural persons who ultimately own or control an entity under applicable definitions.",
+    "application": "Test a common-control hypothesis with records.",
+    "week": 9,
+    "reference": "https://www.fincen.gov/resources/advisories/overview/"
+  },
+  {
+    "term": "Entity resolution",
+    "expansion": "Entity resolution",
+    "category": "Data engineering",
+    "definition": "Determining whether records refer to the same entity.",
+    "application": "Compare identifiers and aliases; retain uncertainty.",
+    "week": 3,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "Anomaly detection",
+    "expansion": "Anomaly detection",
+    "category": "Machine learning",
+    "definition": "Identification of observations unusual relative to a defined baseline.",
+    "application": "Review outliers, not automatic guilt.",
+    "week": 8,
+    "reference": "https://scikit-learn.org/stable/user_guide.html"
+  },
+  {
+    "term": "Transaction monitoring",
+    "expansion": "Transaction monitoring",
+    "category": "Financial crime",
+    "definition": "Review of financial activity for indicators requiring attention.",
+    "application": "Compare amounts to a configurable rule.",
+    "week": 1,
+    "reference": "https://www.fincen.gov/resources/advisories/overview/"
+  },
+  {
+    "term": "Illicit finance",
+    "expansion": "Illicit finance",
+    "category": "Financial crime",
+    "definition": "Financial activity connected to unlawful conduct.",
+    "application": "Distinguish allegations from evidence.",
+    "week": 1,
+    "reference": "https://www.fincen.gov/resources/advisories/overview/"
+  },
+  {
+    "term": "CSV",
+    "expansion": "Comma-separated values",
+    "category": "Data",
+    "definition": "Tabular text format.",
+    "application": "Import rows with csv.DictReader.",
+    "week": 1,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "JSON",
+    "expansion": "JavaScript Object Notation",
+    "category": "Data",
+    "definition": "Text format for objects, arrays and scalar values.",
+    "application": "Parse an offline API response.",
+    "week": 11,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "ETL",
+    "expansion": "Extract, transform, load",
+    "category": "Data engineering",
+    "definition": "Collect, prepare and store data.",
+    "application": "Keep source records unchanged.",
+    "week": 3,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "EDA",
+    "expansion": "Exploratory data analysis",
+    "category": "Data science",
+    "definition": "Inspect data distributions, patterns and quality before modeling.",
+    "application": "Plot transaction amounts.",
+    "week": 4,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "API",
+    "expansion": "Application programming interface",
+    "category": "Programming",
+    "definition": "A defined interface for software communication.",
+    "application": "Retrieve authorized public data.",
+    "week": 11,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "OCR",
+    "expansion": "Optical character recognition",
+    "category": "Data engineering",
+    "definition": "Conversion of visible text in images to machine-readable text.",
+    "application": "Verify extracted invoice amounts manually.",
+    "week": 11,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "NLP",
+    "expansion": "Natural language processing",
+    "category": "Data science",
+    "definition": "Computational analysis of natural language.",
+    "application": "Extract candidate entities from messages.",
+    "week": 11,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "SQL",
+    "expansion": "Structured Query Language",
+    "category": "Databases",
+    "definition": "Language for querying and managing relational data.",
+    "application": "Join transactions to account profiles.",
+    "week": 12,
+    "reference": "https://docs.python.org/3.10/library/sqlite3.html"
+  },
+  {
+    "term": "PII",
+    "expansion": "Personally identifiable information",
+    "category": "Privacy",
+    "definition": "Information that identifies or can help identify a person.",
+    "application": "Never commit real customer records.",
+    "week": 1,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "UTXO",
+    "expansion": "Unspent transaction output",
+    "category": "Cryptocurrency",
+    "definition": "An output not yet spent in a UTXO-based ledger.",
+    "application": "Distinguish ledger outputs from account balances.",
+    "week": 10,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "Feature",
+    "expansion": "Feature",
+    "category": "Machine learning",
+    "definition": "Input variable supplied to a model.",
+    "application": "Use amount and prior activity known at prediction time.",
+    "week": 5,
+    "reference": "https://scikit-learn.org/stable/user_guide.html"
+  },
+  {
+    "term": "Label",
+    "expansion": "Label",
+    "category": "Machine learning",
+    "definition": "Target used for supervised learning.",
+    "application": "Use synthetic adjudicated labels, not alert flags.",
+    "week": 5,
+    "reference": "https://scikit-learn.org/stable/user_guide.html"
+  },
+  {
+    "term": "Data leakage",
+    "expansion": "Data leakage",
+    "category": "Machine learning",
+    "definition": "Information unavailable at prediction time contaminating model development.",
+    "application": "Split before fitting preprocessing.",
+    "week": 5,
+    "reference": "https://scikit-learn.org/stable/user_guide.html"
+  },
+  {
+    "term": "Precision",
+    "expansion": "Precision",
+    "category": "Machine learning",
+    "definition": "True positives divided by predicted positives.",
+    "application": "Estimate review yield on held-out labels.",
+    "week": 5,
+    "reference": "https://scikit-learn.org/stable/user_guide.html"
+  },
+  {
+    "term": "Recall",
+    "expansion": "Recall",
+    "category": "Machine learning",
+    "definition": "True positives divided by actual positives.",
+    "application": "Estimate coverage of known positives.",
+    "week": 5,
+    "reference": "https://scikit-learn.org/stable/user_guide.html"
+  },
+  {
+    "term": "F1",
+    "expansion": "F1 score",
+    "category": "Machine learning",
+    "definition": "Harmonic mean of precision and recall.",
+    "application": "Compare model trade-offs.",
+    "week": 5,
+    "reference": "https://scikit-learn.org/stable/user_guide.html"
+  },
+  {
+    "term": "ROC",
+    "expansion": "Receiver operating characteristic",
+    "category": "Machine learning",
+    "definition": "True-positive versus false-positive rate over thresholds.",
+    "application": "Use with precision-recall for rare classes.",
+    "week": 5,
+    "reference": "https://scikit-learn.org/stable/user_guide.html"
+  },
+  {
+    "term": "Regression",
+    "expansion": "Regression",
+    "category": "Statistics",
+    "definition": "Modeling a numeric outcome from predictors.",
+    "application": "Estimate expected amount with uncertainty.",
+    "week": 6,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "Z-score",
+    "expansion": "Standard score",
+    "category": "Statistics",
+    "definition": "Distance from mean measured in standard deviations.",
+    "application": "Check assumptions before interpreting.",
+    "week": 6,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "Random forest",
+    "expansion": "Random forest",
+    "category": "Machine learning",
+    "definition": "Ensemble of randomized decision trees.",
+    "application": "Compare to a baseline with held-out metrics.",
+    "week": 7,
+    "reference": "https://scikit-learn.org/stable/user_guide.html"
+  },
+  {
+    "term": "Isolation forest",
+    "expansion": "Isolation forest",
+    "category": "Machine learning",
+    "definition": "Anomaly method based on isolating observations.",
+    "application": "Validate unusual records with context.",
+    "week": 8,
+    "reference": "https://scikit-learn.org/stable/user_guide.html"
+  },
+  {
+    "term": "Node",
+    "expansion": "Node",
+    "category": "Network analysis",
+    "definition": "Entity represented in a graph.",
+    "application": "Represent an account.",
+    "week": 9,
+    "reference": "https://networkx.org/documentation/stable/tutorial.html"
+  },
+  {
+    "term": "Edge",
+    "expansion": "Edge",
+    "category": "Network analysis",
+    "definition": "Relationship connecting nodes.",
+    "application": "Represent a directed transfer.",
+    "week": 9,
+    "reference": "https://networkx.org/documentation/stable/tutorial.html"
+  },
+  {
+    "term": "Net flow",
+    "expansion": "Net flow",
+    "category": "Finance",
+    "definition": "Receipts minus payments over a defined scope.",
+    "application": "Not a balance without complete records.",
+    "week": 1,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "Gross volume",
+    "expansion": "Gross volume",
+    "category": "Finance",
+    "definition": "Sum of transfer amounts counted once per transaction.",
+    "application": "Avoid double-counting both sides.",
+    "week": 1,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "Provenance",
+    "expansion": "Provenance",
+    "category": "Intelligence",
+    "definition": "Record of source, collection and transformations.",
+    "application": "Document where evidence originated.",
+    "week": 1,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "SHA-256",
+    "expansion": "Secure Hash Algorithm 256-bit",
+    "category": "Evidence",
+    "definition": "Cryptographic digest used to compare file bytes.",
+    "application": "Detect changes; hash alone does not authenticate source.",
+    "week": 1,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "Analytical confidence",
+    "expansion": "Analytical confidence",
+    "category": "Intelligence",
+    "definition": "Assessment of evidence quality and support for a judgment.",
+    "application": "Separate confidence from probability.",
+    "week": 1,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "Hypothesis",
+    "expansion": "Hypothesis",
+    "category": "Intelligence",
+    "definition": "Testable explanation of observed activity.",
+    "application": "Compare common ownership and routine commerce.",
+    "week": 1,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "Function",
+    "expansion": "Function",
+    "category": "Python",
+    "definition": "Reusable callable block of code.",
+    "application": "Define a transaction screening routine.",
+    "week": 2,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "Parameter",
+    "expansion": "Parameter",
+    "category": "Python",
+    "definition": "Name declared in a function definition.",
+    "application": "Use threshold as a parameter.",
+    "week": 2,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "Argument",
+    "expansion": "Argument",
+    "category": "Python",
+    "definition": "Value passed to a function.",
+    "application": "Pass 5000 as a classroom threshold.",
+    "week": 2,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "return",
+    "expansion": "Return statement",
+    "category": "Python",
+    "definition": "Ends a function and returns a value to its caller.",
+    "application": "Return a Boolean screening result.",
+    "week": 2,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "Scope",
+    "expansion": "Scope",
+    "category": "Python",
+    "definition": "Region where a name is accessible.",
+    "application": "Keep counters local to functions.",
+    "week": 2,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "Dictionary",
+    "expansion": "Dictionary",
+    "category": "Python",
+    "definition": "Mapping from unique keys to values.",
+    "application": "Store records keyed by transaction ID.",
+    "week": 1,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "List",
+    "expansion": "List",
+    "category": "Python",
+    "definition": "Ordered mutable collection.",
+    "application": "Collect transaction IDs.",
+    "week": 1,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "append",
+    "expansion": "List append method",
+    "category": "Python",
+    "definition": "Adds one item to a list.",
+    "application": "Append a flagged ID.",
+    "week": 1,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "Primary key",
+    "expansion": "Primary key",
+    "category": "Databases",
+    "definition": "Unique row identifier in a table.",
+    "application": "Use transaction ID.",
+    "week": 12,
+    "reference": "https://docs.python.org/3.10/library/sqlite3.html"
+  },
+  {
+    "term": "Foreign key",
+    "expansion": "Foreign key",
+    "category": "Databases",
+    "definition": "Reference to a key in another table.",
+    "application": "Link a transaction to an account.",
+    "week": 12,
+    "reference": "https://docs.python.org/3.10/library/sqlite3.html"
+  },
+  {
+    "term": "JOIN",
+    "expansion": "Join",
+    "category": "Databases",
+    "definition": "Combines rows using a specified relationship.",
+    "application": "Check cardinality to avoid inflated totals.",
+    "week": 12,
+    "reference": "https://docs.python.org/3.10/library/sqlite3.html"
+  },
+  {
+    "term": "Commit",
+    "expansion": "Git commit",
+    "category": "Git",
+    "definition": "Recorded snapshot of tracked changes.",
+    "application": "Commit completed exercises.",
+    "week": 1,
+    "reference": "https://git-scm.com/docs"
+  },
+  {
+    "term": "Fetch",
+    "expansion": "Git fetch",
+    "category": "Git",
+    "definition": "Retrieves remote references without changing working files.",
+    "application": "Inspect remote changes before pulling.",
+    "week": 1,
+    "reference": "https://git-scm.com/docs"
+  },
+  {
+    "term": "Rebase",
+    "expansion": "Git rebase",
+    "category": "Git",
+    "definition": "Reapplies commits on another base.",
+    "application": "Use carefully for unpublished local work.",
+    "week": 1,
+    "reference": "https://git-scm.com/docs"
+  },
+  {
+    "term": "Decimal",
+    "expansion": "Decimal arithmetic",
+    "category": "Python",
+    "definition": "Base-ten arithmetic useful for exact monetary calculations.",
+    "application": "Parse money from strings.",
+    "week": 2,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "Reconciliation",
+    "expansion": "Reconciliation",
+    "category": "Finance",
+    "definition": "Comparing records or totals to explain differences.",
+    "application": "Match ledger entries to invoices.",
+    "week": 3,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "Balance sheet",
+    "expansion": "Balance sheet",
+    "category": "Finance",
+    "definition": "Assets, liabilities and equity at a point in time.",
+    "application": "Do not confuse flow with balance.",
+    "week": 1,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "Cash flow",
+    "expansion": "Cash flow",
+    "category": "Finance",
+    "definition": "Cash inflows and outflows over a period.",
+    "application": "Compare cash receipts and payments.",
+    "week": 4,
+    "reference": "https://docs.python.org/3.10/tutorial/"
+  },
+  {
+    "term": "False positive",
+    "expansion": "False positive",
+    "category": "Machine learning",
+    "definition": "Predicted positive with a negative reference label.",
+    "application": "Account for review burden.",
+    "week": 5,
+    "reference": "https://scikit-learn.org/stable/user_guide.html"
+  },
+  {
+    "term": "False negative",
+    "expansion": "False negative",
+    "category": "Machine learning",
+    "definition": "Predicted negative with a positive reference label.",
+    "application": "Estimate missed cases.",
+    "week": 5,
+    "reference": "https://scikit-learn.org/stable/user_guide.html"
+  },
+  {
+    "term": "Class imbalance",
+    "expansion": "Class imbalance",
+    "category": "Machine learning",
+    "definition": "Unequal frequencies of target classes.",
+    "application": "Avoid relying on accuracy alone.",
+    "week": 5,
+    "reference": "https://scikit-learn.org/stable/user_guide.html"
+  }
+]
