@@ -12,4 +12,4 @@ Answer in your own words.
 9. Give an alternative explanation for unusual activity and a record that could corroborate it.
 10. Why preserve original inputs and avoid publishing private data?
 
-Grading: setup 10, practice 15, case 55, quiz 20 (2 each). Target 80/100 and correct material errors before advancing.
+Competency check: explain each answer in your own words, complete the independent case and reproduce the outputs. Review material misunderstandings before advancing. Personal scores are not published.

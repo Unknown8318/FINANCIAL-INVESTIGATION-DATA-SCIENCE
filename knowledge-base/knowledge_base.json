@@ -51,7 +51,7 @@
     "definition": "Systematic collection and evaluation of publicly available information.",
     "application": "Check provenance of public filings.",
     "week": 11,
-    "reference": "https://docs.python.org/3.10/tutorial/"
+    "reference": "https://www.fincen.gov/resources/advisories/overview/"
   },
   {
     "term": "Beneficial ownership",
@@ -69,7 +69,7 @@
     "definition": "Determining whether records refer to the same entity.",
     "application": "Compare identifiers and aliases; retain uncertainty.",
     "week": 3,
-    "reference": "https://docs.python.org/3.10/tutorial/"
+    "reference": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/"
   },
   {
     "term": "Anomaly detection",
@@ -105,7 +105,7 @@
     "definition": "Tabular text format.",
     "application": "Import rows with csv.DictReader.",
     "week": 1,
-    "reference": "https://docs.python.org/3.10/tutorial/"
+    "reference": "https://docs.python.org/3.10/library/csv.html"
   },
   {
     "term": "JSON",
@@ -114,7 +114,7 @@
     "definition": "Text format for objects, arrays and scalar values.",
     "application": "Parse an offline API response.",
     "week": 11,
-    "reference": "https://docs.python.org/3.10/tutorial/"
+    "reference": "https://docs.python.org/3.10/library/json.html"
   },
   {
     "term": "ETL",
@@ -123,7 +123,7 @@
     "definition": "Collect, prepare and store data.",
     "application": "Keep source records unchanged.",
     "week": 3,
-    "reference": "https://docs.python.org/3.10/tutorial/"
+    "reference": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/"
   },
   {
     "term": "EDA",
@@ -132,7 +132,7 @@
     "definition": "Inspect data distributions, patterns and quality before modeling.",
     "application": "Plot transaction amounts.",
     "week": 4,
-    "reference": "https://docs.python.org/3.10/tutorial/"
+    "reference": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/"
   },
   {
     "term": "API",
@@ -141,7 +141,7 @@
     "definition": "A defined interface for software communication.",
     "application": "Retrieve authorized public data.",
     "week": 11,
-    "reference": "https://docs.python.org/3.10/tutorial/"
+    "reference": "https://docs.python.org/3.10/library/urllib.request.html"
   },
   {
     "term": "OCR",
@@ -150,7 +150,7 @@
     "definition": "Conversion of visible text in images to machine-readable text.",
     "application": "Verify extracted invoice amounts manually.",
     "week": 11,
-    "reference": "https://docs.python.org/3.10/tutorial/"
+    "reference": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/"
   },
   {
     "term": "NLP",
@@ -159,7 +159,7 @@
     "definition": "Computational analysis of natural language.",
     "application": "Extract candidate entities from messages.",
     "week": 11,
-    "reference": "https://docs.python.org/3.10/tutorial/"
+    "reference": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/"
   },
   {
     "term": "SQL",
@@ -177,7 +177,7 @@
     "definition": "Information that identifies or can help identify a person.",
     "application": "Never commit real customer records.",
     "week": 1,
-    "reference": "https://docs.python.org/3.10/tutorial/"
+    "reference": "https://www.consumerfinance.gov/complaint/data-use/"
   },
   {
     "term": "UTXO",
@@ -186,7 +186,7 @@
     "definition": "An output not yet spent in a UTXO-based ledger.",
     "application": "Distinguish ledger outputs from account balances.",
     "week": 10,
-    "reference": "https://docs.python.org/3.10/tutorial/"
+    "reference": "https://developer.bitcoin.org/devguide/transactions.html"
   },
   {
     "term": "Feature",
@@ -258,7 +258,7 @@
     "definition": "Modeling a numeric outcome from predictors.",
     "application": "Estimate expected amount with uncertainty.",
     "week": 6,
-    "reference": "https://docs.python.org/3.10/tutorial/"
+    "reference": "https://docs.python.org/3.10/library/statistics.html"
   },
   {
     "term": "Z-score",
@@ -267,7 +267,7 @@
     "definition": "Distance from mean measured in standard deviations.",
     "application": "Check assumptions before interpreting.",
     "week": 6,
-    "reference": "https://docs.python.org/3.10/tutorial/"
+    "reference": "https://docs.python.org/3.10/library/statistics.html"
   },
   {
     "term": "Random forest",
@@ -312,7 +312,7 @@
     "definition": "Receipts minus payments over a defined scope.",
     "application": "Not a balance without complete records.",
     "week": 1,
-    "reference": "https://docs.python.org/3.10/tutorial/"
+    "reference": "https://www.sec.gov/search-filings"
   },
   {
     "term": "Gross volume",
@@ -321,7 +321,7 @@
     "definition": "Sum of transfer amounts counted once per transaction.",
     "application": "Avoid double-counting both sides.",
     "week": 1,
-    "reference": "https://docs.python.org/3.10/tutorial/"
+    "reference": "https://www.sec.gov/search-filings"
   },
   {
     "term": "Provenance",
@@ -330,7 +330,7 @@
     "definition": "Record of source, collection and transformations.",
     "application": "Document where evidence originated.",
     "week": 1,
-    "reference": "https://docs.python.org/3.10/tutorial/"
+    "reference": "https://www.fincen.gov/resources/advisories/overview/"
   },
   {
     "term": "SHA-256",
@@ -339,7 +339,7 @@
     "definition": "Cryptographic digest used to compare file bytes.",
     "application": "Detect changes; hash alone does not authenticate source.",
     "week": 1,
-    "reference": "https://docs.python.org/3.10/tutorial/"
+    "reference": "https://docs.python.org/3.10/library/hashlib.html"
   },
   {
     "term": "Analytical confidence",
@@ -348,7 +348,7 @@
     "definition": "Assessment of evidence quality and support for a judgment.",
     "application": "Separate confidence from probability.",
     "week": 1,
-    "reference": "https://docs.python.org/3.10/tutorial/"
+    "reference": "https://www.fincen.gov/resources/advisories/overview/"
   },
   {
     "term": "Hypothesis",
@@ -357,7 +357,7 @@
     "definition": "Testable explanation of observed activity.",
     "application": "Compare common ownership and routine commerce.",
     "week": 1,
-    "reference": "https://docs.python.org/3.10/tutorial/"
+    "reference": "https://www.fincen.gov/resources/advisories/overview/"
   },
   {
     "term": "Function",
@@ -492,7 +492,7 @@
     "definition": "Base-ten arithmetic useful for exact monetary calculations.",
     "application": "Parse money from strings.",
     "week": 2,
-    "reference": "https://docs.python.org/3.10/tutorial/"
+    "reference": "https://docs.python.org/3.10/library/decimal.html"
   },
   {
     "term": "Reconciliation",
@@ -501,7 +501,7 @@
     "definition": "Comparing records or totals to explain differences.",
     "application": "Match ledger entries to invoices.",
     "week": 3,
-    "reference": "https://docs.python.org/3.10/tutorial/"
+    "reference": "https://www.sec.gov/search-filings"
   },
   {
     "term": "Balance sheet",
@@ -510,7 +510,7 @@
     "definition": "Assets, liabilities and equity at a point in time.",
     "application": "Do not confuse flow with balance.",
     "week": 1,
-    "reference": "https://docs.python.org/3.10/tutorial/"
+    "reference": "https://www.sec.gov/search-filings"
   },
   {
     "term": "Cash flow",
@@ -519,7 +519,7 @@
     "definition": "Cash inflows and outflows over a period.",
     "application": "Compare cash receipts and payments.",
     "week": 4,
-    "reference": "https://docs.python.org/3.10/tutorial/"
+    "reference": "https://www.sec.gov/search-filings"
   },
   {
     "term": "False positive",

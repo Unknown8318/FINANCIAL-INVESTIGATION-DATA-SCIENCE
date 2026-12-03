@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# FIDSDP local generated outputs and editor-specific settings
+/generated-training-data/
+/generated-large/
+/outputs/
+/week04_histogram.png
+.vscode/

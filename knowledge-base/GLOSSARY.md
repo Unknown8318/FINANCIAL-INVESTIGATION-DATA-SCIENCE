@@ -1,6 +1,6 @@
 # FIDSDP glossary
 
-Original learner terminology: [Core Financial Investigation Terms](../Core%20Financial%20Investigation%20Terms.md). Definitions are instructional summaries, not legal advice.
+Original learner terminology: [Core Financial Investigation Terms](../Core%20Financial%20Investigation%20Terms.md). Definitions are instructional summaries, not legal advice. Related reading links provide context rather than verbatim definitions.
 
 ### AML
 
@@ -10,6 +10,8 @@ Controls intended to detect and prevent laundering of criminal proceeds.
 
 Application: Review alerts in context; do not infer guilt.
 
+[Related reading](https://www.fincen.gov/resources/advisories/overview/)
+
 ### Analytical confidence
 
 **Analytical confidence · Intelligence · Week 1**
@@ -17,6 +19,8 @@ Application: Review alerts in context; do not infer guilt.
 Assessment of evidence quality and support for a judgment.
 
 Application: Separate confidence from probability.
+
+[Related reading](https://www.fincen.gov/resources/advisories/overview/)
 
 ### Anomaly detection
 
@@ -26,6 +30,8 @@ Identification of observations unusual relative to a defined baseline.
 
 Application: Review outliers, not automatic guilt.
 
+[Related reading](https://scikit-learn.org/stable/user_guide.html)
+
 ### API
 
 **Application programming interface · Programming · Week 11**
@@ -33,6 +39,8 @@ Application: Review outliers, not automatic guilt.
 A defined interface for software communication.
 
 Application: Retrieve authorized public data.
+
+[Related reading](https://docs.python.org/3.10/library/urllib.request.html)
 
 ### append
 
@@ -42,6 +50,8 @@ Adds one item to a list.
 
 Application: Append a flagged ID.
 
+[Related reading](https://docs.python.org/3.10/tutorial/)
+
 ### Argument
 
 **Argument · Python · Week 2**
@@ -49,6 +59,8 @@ Application: Append a flagged ID.
 Value passed to a function.
 
 Application: Pass 5000 as a classroom threshold.
+
+[Related reading](https://docs.python.org/3.10/tutorial/)
 
 ### Balance sheet
 
@@ -58,6 +70,8 @@ Assets, liabilities and equity at a point in time.
 
 Application: Do not confuse flow with balance.
 
+[Related reading](https://www.sec.gov/search-filings)
+
 ### Beneficial ownership
 
 **Beneficial ownership · Financial crime · Week 9**
@@ -65,6 +79,8 @@ Application: Do not confuse flow with balance.
 The natural persons who ultimately own or control an entity under applicable definitions.
 
 Application: Test a common-control hypothesis with records.
+
+[Related reading](https://www.fincen.gov/resources/advisories/overview/)
 
 ### Cash flow
 
@@ -74,6 +90,8 @@ Cash inflows and outflows over a period.
 
 Application: Compare cash receipts and payments.
 
+[Related reading](https://www.sec.gov/search-filings)
+
 ### CDD
 
 **Customer due diligence · Compliance · Week 1**
@@ -81,6 +99,8 @@ Application: Compare cash receipts and payments.
 Risk-based understanding and verification of a customer relationship.
 
 Application: Document expected business activity.
+
+[Related reading](https://www.fincen.gov/resources/advisories/overview/)
 
 ### Class imbalance
 
@@ -90,6 +110,8 @@ Unequal frequencies of target classes.
 
 Application: Avoid relying on accuracy alone.
 
+[Related reading](https://scikit-learn.org/stable/user_guide.html)
+
 ### Commit
 
 **Git commit · Git · Week 1**
@@ -97,6 +119,8 @@ Application: Avoid relying on accuracy alone.
 Recorded snapshot of tracked changes.
 
 Application: Commit completed exercises.
+
+[Related reading](https://git-scm.com/docs)
 
 ### CSV
 
@@ -106,6 +130,8 @@ Tabular text format.
 
 Application: Import rows with csv.DictReader.
 
+[Related reading](https://docs.python.org/3.10/library/csv.html)
+
 ### Data leakage
 
 **Data leakage · Machine learning · Week 5**
@@ -113,6 +139,8 @@ Application: Import rows with csv.DictReader.
 Information unavailable at prediction time contaminating model development.
 
 Application: Split before fitting preprocessing.
+
+[Related reading](https://scikit-learn.org/stable/user_guide.html)
 
 ### Decimal
 
@@ -122,6 +150,8 @@ Base-ten arithmetic useful for exact monetary calculations.
 
 Application: Parse money from strings.
 
+[Related reading](https://docs.python.org/3.10/library/decimal.html)
+
 ### Dictionary
 
 **Dictionary · Python · Week 1**
@@ -129,6 +159,8 @@ Application: Parse money from strings.
 Mapping from unique keys to values.
 
 Application: Store records keyed by transaction ID.
+
+[Related reading](https://docs.python.org/3.10/tutorial/)
 
 ### EDA
 
@@ -138,6 +170,8 @@ Inspect data distributions, patterns and quality before modeling.
 
 Application: Plot transaction amounts.
 
+[Related reading](https://pandas.pydata.org/docs/getting_started/intro_tutorials/)
+
 ### EDD
 
 **Enhanced due diligence · Compliance · Week 1**
@@ -145,6 +179,8 @@ Application: Plot transaction amounts.
 Additional scrutiny for higher-risk circumstances.
 
 Application: Seek authorized corroboration.
+
+[Related reading](https://www.fincen.gov/resources/advisories/overview/)
 
 ### Edge
 
@@ -154,6 +190,8 @@ Relationship connecting nodes.
 
 Application: Represent a directed transfer.
 
+[Related reading](https://networkx.org/documentation/stable/tutorial.html)
+
 ### Entity resolution
 
 **Entity resolution · Data engineering · Week 3**
@@ -161,6 +199,8 @@ Application: Represent a directed transfer.
 Determining whether records refer to the same entity.
 
 Application: Compare identifiers and aliases; retain uncertainty.
+
+[Related reading](https://pandas.pydata.org/docs/getting_started/intro_tutorials/)
 
 ### ETL
 
@@ -170,6 +210,8 @@ Collect, prepare and store data.
 
 Application: Keep source records unchanged.
 
+[Related reading](https://pandas.pydata.org/docs/getting_started/intro_tutorials/)
+
 ### F1
 
 **F1 score · Machine learning · Week 5**
@@ -177,6 +219,8 @@ Application: Keep source records unchanged.
 Harmonic mean of precision and recall.
 
 Application: Compare model trade-offs.
+
+[Related reading](https://scikit-learn.org/stable/user_guide.html)
 
 ### False negative
 
@@ -186,6 +230,8 @@ Predicted negative with a positive reference label.
 
 Application: Estimate missed cases.
 
+[Related reading](https://scikit-learn.org/stable/user_guide.html)
+
 ### False positive
 
 **False positive · Machine learning · Week 5**
@@ -193,6 +239,8 @@ Application: Estimate missed cases.
 Predicted positive with a negative reference label.
 
 Application: Account for review burden.
+
+[Related reading](https://scikit-learn.org/stable/user_guide.html)
 
 ### Feature
 
@@ -202,6 +250,8 @@ Input variable supplied to a model.
 
 Application: Use amount and prior activity known at prediction time.
 
+[Related reading](https://scikit-learn.org/stable/user_guide.html)
+
 ### Fetch
 
 **Git fetch · Git · Week 1**
@@ -209,6 +259,8 @@ Application: Use amount and prior activity known at prediction time.
 Retrieves remote references without changing working files.
 
 Application: Inspect remote changes before pulling.
+
+[Related reading](https://git-scm.com/docs)
 
 ### Foreign key
 
@@ -218,6 +270,8 @@ Reference to a key in another table.
 
 Application: Link a transaction to an account.
 
+[Related reading](https://docs.python.org/3.10/library/sqlite3.html)
+
 ### Function
 
 **Function · Python · Week 2**
@@ -225,6 +279,8 @@ Application: Link a transaction to an account.
 Reusable callable block of code.
 
 Application: Define a transaction screening routine.
+
+[Related reading](https://docs.python.org/3.10/tutorial/)
 
 ### Gross volume
 
@@ -234,6 +290,8 @@ Sum of transfer amounts counted once per transaction.
 
 Application: Avoid double-counting both sides.
 
+[Related reading](https://www.sec.gov/search-filings)
+
 ### Hypothesis
 
 **Hypothesis · Intelligence · Week 1**
@@ -241,6 +299,8 @@ Application: Avoid double-counting both sides.
 Testable explanation of observed activity.
 
 Application: Compare common ownership and routine commerce.
+
+[Related reading](https://www.fincen.gov/resources/advisories/overview/)
 
 ### Illicit finance
 
@@ -250,6 +310,8 @@ Financial activity connected to unlawful conduct.
 
 Application: Distinguish allegations from evidence.
 
+[Related reading](https://www.fincen.gov/resources/advisories/overview/)
+
 ### Isolation forest
 
 **Isolation forest · Machine learning · Week 8**
@@ -257,6 +319,8 @@ Application: Distinguish allegations from evidence.
 Anomaly method based on isolating observations.
 
 Application: Validate unusual records with context.
+
+[Related reading](https://scikit-learn.org/stable/user_guide.html)
 
 ### JOIN
 
@@ -266,6 +330,8 @@ Combines rows using a specified relationship.
 
 Application: Check cardinality to avoid inflated totals.
 
+[Related reading](https://docs.python.org/3.10/library/sqlite3.html)
+
 ### JSON
 
 **JavaScript Object Notation · Data · Week 11**
@@ -273,6 +339,8 @@ Application: Check cardinality to avoid inflated totals.
 Text format for objects, arrays and scalar values.
 
 Application: Parse an offline API response.
+
+[Related reading](https://docs.python.org/3.10/library/json.html)
 
 ### KYC
 
@@ -282,6 +350,8 @@ Processes for establishing customer identity and understanding the relationship.
 
 Application: Compare verified account profile to activity.
 
+[Related reading](https://www.fincen.gov/resources/advisories/overview/)
+
 ### Label
 
 **Label · Machine learning · Week 5**
@@ -289,6 +359,8 @@ Application: Compare verified account profile to activity.
 Target used for supervised learning.
 
 Application: Use synthetic adjudicated labels, not alert flags.
+
+[Related reading](https://scikit-learn.org/stable/user_guide.html)
 
 ### List
 
@@ -298,6 +370,8 @@ Ordered mutable collection.
 
 Application: Collect transaction IDs.
 
+[Related reading](https://docs.python.org/3.10/tutorial/)
+
 ### Net flow
 
 **Net flow · Finance · Week 1**
@@ -305,6 +379,8 @@ Application: Collect transaction IDs.
 Receipts minus payments over a defined scope.
 
 Application: Not a balance without complete records.
+
+[Related reading](https://www.sec.gov/search-filings)
 
 ### NLP
 
@@ -314,6 +390,8 @@ Computational analysis of natural language.
 
 Application: Extract candidate entities from messages.
 
+[Related reading](https://pandas.pydata.org/docs/getting_started/intro_tutorials/)
+
 ### Node
 
 **Node · Network analysis · Week 9**
@@ -321,6 +399,8 @@ Application: Extract candidate entities from messages.
 Entity represented in a graph.
 
 Application: Represent an account.
+
+[Related reading](https://networkx.org/documentation/stable/tutorial.html)
 
 ### OCR
 
@@ -330,6 +410,8 @@ Conversion of visible text in images to machine-readable text.
 
 Application: Verify extracted invoice amounts manually.
 
+[Related reading](https://pandas.pydata.org/docs/getting_started/intro_tutorials/)
+
 ### OSINT
 
 **Open-source intelligence · Intelligence · Week 11**
@@ -337,6 +419,8 @@ Application: Verify extracted invoice amounts manually.
 Systematic collection and evaluation of publicly available information.
 
 Application: Check provenance of public filings.
+
+[Related reading](https://www.fincen.gov/resources/advisories/overview/)
 
 ### Parameter
 
@@ -346,6 +430,8 @@ Name declared in a function definition.
 
 Application: Use threshold as a parameter.
 
+[Related reading](https://docs.python.org/3.10/tutorial/)
+
 ### PII
 
 **Personally identifiable information · Privacy · Week 1**
@@ -353,6 +439,8 @@ Application: Use threshold as a parameter.
 Information that identifies or can help identify a person.
 
 Application: Never commit real customer records.
+
+[Related reading](https://www.consumerfinance.gov/complaint/data-use/)
 
 ### Precision
 
@@ -362,6 +450,8 @@ True positives divided by predicted positives.
 
 Application: Estimate review yield on held-out labels.
 
+[Related reading](https://scikit-learn.org/stable/user_guide.html)
+
 ### Primary key
 
 **Primary key · Databases · Week 12**
@@ -369,6 +459,8 @@ Application: Estimate review yield on held-out labels.
 Unique row identifier in a table.
 
 Application: Use transaction ID.
+
+[Related reading](https://docs.python.org/3.10/library/sqlite3.html)
 
 ### Provenance
 
@@ -378,6 +470,8 @@ Record of source, collection and transformations.
 
 Application: Document where evidence originated.
 
+[Related reading](https://www.fincen.gov/resources/advisories/overview/)
+
 ### Random forest
 
 **Random forest · Machine learning · Week 7**
@@ -385,6 +479,8 @@ Application: Document where evidence originated.
 Ensemble of randomized decision trees.
 
 Application: Compare to a baseline with held-out metrics.
+
+[Related reading](https://scikit-learn.org/stable/user_guide.html)
 
 ### Rebase
 
@@ -394,6 +490,8 @@ Reapplies commits on another base.
 
 Application: Use carefully for unpublished local work.
 
+[Related reading](https://git-scm.com/docs)
+
 ### Recall
 
 **Recall · Machine learning · Week 5**
@@ -401,6 +499,8 @@ Application: Use carefully for unpublished local work.
 True positives divided by actual positives.
 
 Application: Estimate coverage of known positives.
+
+[Related reading](https://scikit-learn.org/stable/user_guide.html)
 
 ### Reconciliation
 
@@ -410,6 +510,8 @@ Comparing records or totals to explain differences.
 
 Application: Match ledger entries to invoices.
 
+[Related reading](https://www.sec.gov/search-filings)
+
 ### Regression
 
 **Regression · Statistics · Week 6**
@@ -417,6 +519,8 @@ Application: Match ledger entries to invoices.
 Modeling a numeric outcome from predictors.
 
 Application: Estimate expected amount with uncertainty.
+
+[Related reading](https://docs.python.org/3.10/library/statistics.html)
 
 ### return
 
@@ -426,6 +530,8 @@ Ends a function and returns a value to its caller.
 
 Application: Return a Boolean screening result.
 
+[Related reading](https://docs.python.org/3.10/tutorial/)
+
 ### ROC
 
 **Receiver operating characteristic · Machine learning · Week 5**
@@ -433,6 +539,8 @@ Application: Return a Boolean screening result.
 True-positive versus false-positive rate over thresholds.
 
 Application: Use with precision-recall for rare classes.
+
+[Related reading](https://scikit-learn.org/stable/user_guide.html)
 
 ### SAR
 
@@ -442,6 +550,8 @@ A regulated report of qualifying suspicious activity; rules vary by jurisdiction
 
 Application: A classroom alert is not a filing decision.
 
+[Related reading](https://www.fincen.gov/resources/advisories/overview/)
+
 ### Scope
 
 **Scope · Python · Week 2**
@@ -449,6 +559,8 @@ Application: A classroom alert is not a filing decision.
 Region where a name is accessible.
 
 Application: Keep counters local to functions.
+
+[Related reading](https://docs.python.org/3.10/tutorial/)
 
 ### SHA-256
 
@@ -458,6 +570,8 @@ Cryptographic digest used to compare file bytes.
 
 Application: Detect changes; hash alone does not authenticate source.
 
+[Related reading](https://docs.python.org/3.10/library/hashlib.html)
+
 ### SQL
 
 **Structured Query Language · Databases · Week 12**
@@ -465,6 +579,8 @@ Application: Detect changes; hash alone does not authenticate source.
 Language for querying and managing relational data.
 
 Application: Join transactions to account profiles.
+
+[Related reading](https://docs.python.org/3.10/library/sqlite3.html)
 
 ### Transaction monitoring
 
@@ -474,6 +590,8 @@ Review of financial activity for indicators requiring attention.
 
 Application: Compare amounts to a configurable rule.
 
+[Related reading](https://www.fincen.gov/resources/advisories/overview/)
+
 ### UTXO
 
 **Unspent transaction output · Cryptocurrency · Week 10**
@@ -482,6 +600,8 @@ An output not yet spent in a UTXO-based ledger.
 
 Application: Distinguish ledger outputs from account balances.
 
+[Related reading](https://developer.bitcoin.org/devguide/transactions.html)
+
 ### Z-score
 
 **Standard score · Statistics · Week 6**
@@ -489,3 +609,5 @@ Application: Distinguish ledger outputs from account balances.
 Distance from mean measured in standard deviations.
 
 Application: Check assumptions before interpreting.
+
+[Related reading](https://docs.python.org/3.10/library/statistics.html)
