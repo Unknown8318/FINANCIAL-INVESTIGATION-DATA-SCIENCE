@@ -34,9 +34,9 @@ Track lessons, exercises, and next steps. Personal assessment scores and grades 
 | 1.2C Loops | Concepts reviewed; screening demonstrated in other exercises |
 | 1.2D CSV ingestion practical | Completed |
 | 1.2D Nested dictionary extension | Completed |
-| 1.2D Financial intelligence assessment | Submitted; follow-up practice pending |
-| 1.2D CSV knowledge check | Pending |
-| 1.2E Functions | Upcoming |
+| 1.2D Financial intelligence assessment | Reviewed; confidence calibration ongoing |
+| 1.2D CSV knowledge check | Completed |
+| 1.2E Functions | In progress |
 
 ## Materials and next steps
 
@@ -45,4 +45,4 @@ Track lessons, exercises, and next steps. Personal assessment scores and grades 
 - [Independent case](modules/week-01/project.md)
 - [Week 01 assessment](modules/week-01/assessment.md)
 
-Resume with the financial intelligence follow-up exercise, then the CSV knowledge check and Python functions. The standalone exercises.py, independent case and final assessment remain outstanding. Submitted practical scripts have been reviewed statically; instructor execution testing has not been performed.
+Resume at Lesson 1.2E-A: function definitions and parameters. Continue confidence calibration in future casework. Weeks 2–13 are available as starter modules; learning status remains planned. The standalone exercises.py, independent case and final assessment remain outstanding. Submitted practical scripts have been reviewed statically; instructor execution testing has not been performed.

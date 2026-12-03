@@ -1,25 +1,32 @@
 # Financial Investigation Data Science Development Program (FIDSDP)
 
-A comprehensive, hands-on financial investigation data science development program covering Python, AML, fraud detection, financial intelligence, machine learning, and blockchain analysis.
+A self-paced, competency-based curriculum and professional learning portfolio. All 13 weeks now have a learner-facing starter module; the expanded examples and tests require local execution verification. Begin with [getting started](GETTING_STARTED.md), [syllabus](SYLLABUS.md) and [progress](PROGRESS.md).
 
-Start with [Week 01](modules/week-01/README.md), review the [syllabus](SYLLABUS.md), and track [progress](PROGRESS.md).
+| Week | Module | Deliverable |
+|---|---|---|
+| [01](modules/week-01/README.md) | Financial investigation foundations | Initial transaction review |
+| [02](modules/week-02/README.md) | Python programming fundamentals | Reusable transaction analysis toolkit |
+| [03](modules/week-03/README.md) | Data cleaning and engineering | Auditable financial data cleaning pipeline |
+| [04](modules/week-04/README.md) | Exploratory data analysis | Financial intelligence dashboard |
+| [05](modules/week-05/README.md) | Fraud classification | Validated synthetic classifier |
+| [06](modules/week-06/README.md) | Statistics and regression | Financial behavior analysis |
+| [07](modules/week-07/README.md) | Feature engineering and ensembles | Explainable synthetic risk-ranking model |
+| [08](modules/week-08/README.md) | Anomaly detection | Unusual activity review queue |
+| [09](modules/week-09/README.md) | Network and graph analytics | Financial relationship map |
+| [10](modules/week-10/README.md) | Cryptocurrency investigation | Offline public-ledger analytical report |
+| [11](modules/week-11/README.md) | APIs, automation and document intelligence | Offline collection and extraction pipeline |
+| [12](modules/week-12/README.md) | SQL, databases and deployment | Financial intelligence database and query tool |
+| [13](modules/week-13/README.md) | Capstone investigation | Operation Paper Trail reproducible assessment |
 
-| Week | Module | Project | Status |
-|---|---|---|---|
-| [01](modules/week-01/README.md) | Orientation and financial investigation | Initial transaction review | Ready |
-| 02 | Python fundamentals | Transaction summaries | Planned |
-| 03 | Advanced Python and pandas | Data cleaning pipeline | Planned |
-| 04 | Exploratory data analysis | Transaction dashboard | Planned |
-| 05 | Fraud classification | Validated fraud classifier | Planned |
-| 06 | Statistics and regression | Financial behavior analysis | Planned |
-| 07 | Feature engineering and ensembles | Risk scoring | Planned |
-| 08 | Anomaly detection | Unusual activity detection | Planned |
-| 09 | Network and graph analytics | Financial relationship mapping | Planned |
-| 10 | Cryptocurrency investigation | Public ledger analysis | Planned |
-| 11 | APIs and automation | Data collection pipeline | Planned |
-| 12 | SQL and deployment | Financial intelligence database | Planned |
-| 13 | Capstone investigation | Operation Paper Trail | Planned |
+## Resources
 
-Week 01 is available; subsequent modules are planned, not yet authored. Work at your own pace. All case data are synthetic; never publish private records or credentials. Indicators are leads, not evidence of criminality. This is a self-study portfolio, not an accredited certification.
+- [Knowledge base](knowledge-base/README.md) and [original core terminology](Core%20Financial%20Investigation%20Terms.md)
+- [Visual learning library](visual-library/README.md)
+- [Reference library](references/README.md)
+- [Shared datasets and generator](datasets/README.md)
+- [Operation Paper Trail](investigations/operation-paper-trail/README.md)
+- [Interactive labs](interactive-labs/README.md)
+- [Portfolio](portfolio/README.md)
+- [Curriculum design standard](docs/CURRICULUM_STANDARD.md)
 
-Structure inspired by [DATA-SCIENCE-LEARNING](https://github.com/Unknown8318/DATA-SCIENCE-LEARNING).
+All bundled data are fictional or synthetic. Indicators are leads, not proof; do not publish private records or credentials. Not an accredited certification. Personal grades remain off GitHub. Inspired by [DATA-SCIENCE-LEARNING](https://github.com/Unknown8318/DATA-SCIENCE-LEARNING).
