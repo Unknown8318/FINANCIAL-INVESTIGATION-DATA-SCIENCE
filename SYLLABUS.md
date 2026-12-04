@@ -57,3 +57,8 @@ Investigation design; Integrating methods; Defensible reporting. Deliverable: Op
 ## Assessment and ethics
 
 Use competency checks and feedback; do not publish personal scores. Test examples locally, preserve originals and cite evidence. Optional future extensions: forensic accounting, geospatial intelligence, OCR/PDF processing, advanced NLP, model calibration, XGBoost, Streamlit and live authorized collection. These are not full standalone tracks in this starter release.
+
+
+## Applied BSA financial intelligence track
+
+[BSA applied laboratory](modules/bsa-lab/README.md) · [Linked synthetic BSA records](datasets/bsa/README.md). Complete alongside the 13 core weeks. Includes SAR/CTR report relationships, wire and account activity, structured and unstructured data, Python, SQL, narrative NLP, statistics, anomaly detection, dashboard output and optional Spark. No real confidential BSA data.

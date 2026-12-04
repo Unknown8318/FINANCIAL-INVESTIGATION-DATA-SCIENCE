@@ -22,3 +22,13 @@
 | ROC | Receiver operating characteristic | Machine learning |
 | SHA-256 | Secure Hash Algorithm 256-bit | Evidence |
 | JOIN | Join | Databases |
+
+## BSA and platform additions
+
+| Acronym | Expansion | Context |
+|---|---|---|
+| BSA | Bank Secrecy Act | Compliance |
+| CTR | Currency Transaction Report | Compliance |
+| FinCEN | Financial Crimes Enforcement Network | Compliance |
+| CTE | Common table expression | Databases |
+| TF-IDF | Term frequency–inverse document frequency | Data science |

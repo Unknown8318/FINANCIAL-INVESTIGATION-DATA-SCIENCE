@@ -30,3 +30,8 @@ A self-paced, competency-based curriculum and professional learning portfolio. A
 - [Curriculum design standard](docs/CURRICULUM_STANDARD.md)
 
 All bundled data are fictional or synthetic. Indicators are leads, not proof; do not publish private records or credentials. Not an accredited certification. Personal grades remain off GitHub. Inspired by [DATA-SCIENCE-LEARNING](https://github.com/Unknown8318/DATA-SCIENCE-LEARNING).
+
+
+## Applied BSA financial intelligence track
+
+[BSA applied laboratory](modules/bsa-lab/README.md) · [Linked synthetic BSA records](datasets/bsa/README.md). Complete alongside the 13 core weeks. Includes SAR/CTR report relationships, wire and account activity, structured and unstructured data, Python, SQL, narrative NLP, statistics, anomaly detection, dashboard output and optional Spark. No real confidential BSA data.

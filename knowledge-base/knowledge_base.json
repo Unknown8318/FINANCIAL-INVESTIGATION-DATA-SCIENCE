@@ -547,5 +547,77 @@
     "application": "Avoid relying on accuracy alone.",
     "week": 5,
     "reference": "https://scikit-learn.org/stable/user_guide.html"
+  },
+  {
+    "term": "BSA",
+    "expansion": "Bank Secrecy Act",
+    "category": "Compliance",
+    "definition": "US statutory framework for financial reporting and recordkeeping.",
+    "application": "Distinguish reports from underlying activity.",
+    "week": 1,
+    "reference": "https://www.fincen.gov/about-fincen/fincen-year-review"
+  },
+  {
+    "term": "CTR",
+    "expansion": "Currency Transaction Report",
+    "category": "Compliance",
+    "definition": "Report of qualifying currency activity under applicable requirements.",
+    "application": "Analyze cash activity and distinct reports separately.",
+    "week": 1,
+    "reference": "https://www.fincen.gov/resources/frequently-asked-questions-regarding-fincen-currency-transaction-report-ctr"
+  },
+  {
+    "term": "FinCEN",
+    "expansion": "Financial Crimes Enforcement Network",
+    "category": "Compliance",
+    "definition": "US Treasury bureau administering BSA reporting and financial intelligence functions.",
+    "application": "Consult official guidance and public aggregate statistics.",
+    "week": 1,
+    "reference": "https://www.fincen.gov/"
+  },
+  {
+    "term": "CTE",
+    "expansion": "Common table expression",
+    "category": "Databases",
+    "definition": "Named query result scoped to one SQL statement.",
+    "application": "Deduplicate linked observations before aggregating.",
+    "week": 12,
+    "reference": "https://www.postgresql.org/docs/current/queries-with.html"
+  },
+  {
+    "term": "TF-IDF",
+    "expansion": "Term frequency–inverse document frequency",
+    "category": "Data science",
+    "definition": "Text weighting based on frequency and rarity across documents.",
+    "application": "Retrieve fictional SAR narratives.",
+    "week": 11,
+    "reference": "https://scikit-learn.org/stable/modules/feature_extraction.html"
+  },
+  {
+    "term": "Parquet",
+    "expansion": "Apache Parquet",
+    "category": "Data engineering",
+    "definition": "Column-oriented analytical file format.",
+    "application": "Store partitioned data.",
+    "week": 12,
+    "reference": "https://parquet.apache.org/"
+  },
+  {
+    "term": "Spark",
+    "expansion": "Apache Spark",
+    "category": "Data engineering",
+    "definition": "Distributed processing engine supporting SQL and DataFrames.",
+    "application": "Practice local large-scale aggregation.",
+    "week": 12,
+    "reference": "https://spark.apache.org/docs/latest/"
+  },
+  {
+    "term": "Hive",
+    "expansion": "Apache Hive",
+    "category": "Data engineering",
+    "definition": "SQL-oriented data warehouse technology.",
+    "application": "Learn table and partition concepts.",
+    "week": 12,
+    "reference": "https://hive.apache.org/docs/latest/language/languagemanual/"
   }
 ]

@@ -12,3 +12,7 @@ All bundled data are fabricated. Account and entity identifiers are fictional. U
 | ../investigations/operation-paper-trail/evidence/ | 8 documents | Independent investigative evidence |
 
 The larger generator creates accounts, transactions, dirty records and hashes. Generated outputs should stay local unless reviewed. See [dictionary](data_dictionary.md).
+
+## Applied BSA financial intelligence track
+
+[Linked synthetic BSA records](bsa/README.md). Complete alongside the 13 core weeks. Includes SAR/CTR report relationships, wire and account activity, structured and unstructured data, Python, SQL, narrative NLP, statistics, anomaly detection, dashboard output and optional Spark. No real confidential BSA data.

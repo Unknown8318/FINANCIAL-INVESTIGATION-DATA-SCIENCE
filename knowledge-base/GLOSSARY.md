@@ -611,3 +611,85 @@ Distance from mean measured in standard deviations.
 Application: Check assumptions before interpreting.
 
 [Related reading](https://docs.python.org/3.10/library/statistics.html)
+
+## BSA and data-platform additions
+
+### BSA
+
+**Bank Secrecy Act · Compliance · Week 1**
+
+US statutory framework for financial reporting and recordkeeping.
+
+Application: Distinguish reports from underlying activity.
+
+[Related reading](https://www.fincen.gov/about-fincen/fincen-year-review)
+
+### CTR
+
+**Currency Transaction Report · Compliance · Week 1**
+
+Report of qualifying currency activity under applicable requirements.
+
+Application: Analyze cash activity and distinct reports separately.
+
+[Related reading](https://www.fincen.gov/resources/frequently-asked-questions-regarding-fincen-currency-transaction-report-ctr)
+
+### FinCEN
+
+**Financial Crimes Enforcement Network · Compliance · Week 1**
+
+US Treasury bureau administering BSA reporting and financial intelligence functions.
+
+Application: Consult official guidance and public aggregate statistics.
+
+[Related reading](https://www.fincen.gov/)
+
+### CTE
+
+**Common table expression · Databases · Week 12**
+
+Named query result scoped to one SQL statement.
+
+Application: Deduplicate linked observations before aggregating.
+
+[Related reading](https://www.postgresql.org/docs/current/queries-with.html)
+
+### TF-IDF
+
+**Term frequency–inverse document frequency · Data science · Week 11**
+
+Text weighting based on frequency and rarity across documents.
+
+Application: Retrieve fictional SAR narratives.
+
+[Related reading](https://scikit-learn.org/stable/modules/feature_extraction.html)
+
+### Parquet
+
+**Apache Parquet · Data engineering · Week 12**
+
+Column-oriented analytical file format.
+
+Application: Store partitioned data.
+
+[Related reading](https://parquet.apache.org/)
+
+### Spark
+
+**Apache Spark · Data engineering · Week 12**
+
+Distributed processing engine supporting SQL and DataFrames.
+
+Application: Practice local large-scale aggregation.
+
+[Related reading](https://spark.apache.org/docs/latest/)
+
+### Hive
+
+**Apache Hive · Data engineering · Week 12**
+
+SQL-oriented data warehouse technology.
+
+Application: Learn table and partition concepts.
+
+[Related reading](https://hive.apache.org/docs/latest/language/languagemanual/)
