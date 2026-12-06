@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="370" viewBox="0 0 860 370" role="img" aria-labelledby="title description">
+  <title id="title">Transaction review dashboard preview</title>
+  <desc id="description">Synthetic data, 5,000 dollar threshold. Out of 2,400 observations, 1,665 or 69.38 percent are queued, representing 90.77 percent of gross volume. All four channels queue approximately 69 to 70 percent of observations.</desc>
+  <rect width="860" height="370" rx="14" fill="#102333"/>
+  <g font-family="system-ui,sans-serif" fill="#fff">
+    <text x="32" y="43" font-size="26" font-weight="700">Transaction review queue</text>
+    <text x="32" y="70" font-size="15" fill="#c0d2e1">Static preview • Synthetic data only • $5,000 cutoff</text>
+    <g font-size="15" fill="#c0d2e1">
+      <text x="32" y="111">Observations</text><text x="235" y="111">Queued</text>
+      <text x="438" y="111">Queue rate</text><text x="641" y="111">Gross volume queued</text>
+    </g>
+    <g font-size="29" font-weight="700">
+      <text x="32" y="146">2,400</text><text x="235" y="146">1,665</text>
+      <text x="438" y="146">69.38%</text><text x="641" y="146">90.77%</text>
+    </g>
+    <path d="M32 169H828" stroke="#476074"/>
+    <text x="32" y="199" font-size="17" font-weight="700">Queued share of each channel</text>
+    <g fill="#476074">
+      <rect x="112" y="219" width="530" height="12" rx="6"/><rect x="112" y="252" width="530" height="12" rx="6"/>
+      <rect x="112" y="285" width="530" height="12" rx="6"/><rect x="112" y="318" width="530" height="12" rx="6"/>
+    </g>
+    <g fill="#6be1be">
+      <rect x="112" y="219" width="366.07" height="12" rx="6"/><rect x="112" y="252" width="367.06" height="12" rx="6"/>
+      <rect x="112" y="285" width="364.26" height="12" rx="6"/><rect x="112" y="318" width="373.39" height="12" rx="6"/>
+    </g>
+    <g font-size="15">
+      <text x="32" y="231">ACH</text><text x="665" y="231">422 / 611</text>
+      <text x="32" y="264">Card</text><text x="665" y="264">410 / 592</text>
+      <text x="32" y="297">Cash</text><text x="665" y="297">411 / 598</text>
+      <text x="32" y="330">Wire</text><text x="665" y="330">422 / 599</text>
+    </g>
+  </g>
+</svg>
