@@ -4,6 +4,10 @@
 
 ![Static dashboard preview showing review queue metrics by channel](dashboard-preview.svg)
 
+## Run the interactive dashboard
+
+Use the [Streamlit lab](streamlit.md) to explore thresholds and filters in your browser. It uses the same full synthetic CSV as Power BI, from either SQLite or Snowflake.
+
 ## Run in Snowflake
 
 Use the [Snowflake SQL walkthrough](snowflake/README.md) to stage the same files, reproduce the joins and threshold results, and export the Power BI input from a sandbox warehouse. The local SQLite workflow below is unchanged.
