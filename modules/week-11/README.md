@@ -17,3 +17,7 @@
 Data: [shared data library](../../datasets/README.md). Case: [Operation Paper Trail](../../investigations/operation-paper-trail/README.md). Setup: [Getting started](../../GETTING_STARTED.md). Glossary: [key terms](../../knowledge-base/GLOSSARY.md).
 
 Example is instructional, not production software. See troubleshooting in the lesson.
+
+## Optional: live public data
+
+Try the [free Treasury API lab](public-api/README.md) for GET requests, pagination, schema validation, and a clean CSV with provenance. Start with the offline fixture, then try the live endpoint; the original document-intelligence exercise stays offline.
