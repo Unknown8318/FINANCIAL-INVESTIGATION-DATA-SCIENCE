@@ -1,0 +1,16 @@
+{
+  "fixture": "Fictional values for API training, not U.S. public debt",
+  "data": [
+    {
+      "record_date": "2024-01-04",
+      "tot_pub_debt_out_amt": "1005.75"
+    },
+    {
+      "record_date": "2024-01-05",
+      "tot_pub_debt_out_amt": "1008.00"
+    }
+  ],
+  "meta": {
+    "total-pages": 2
+  }
+}
