@@ -4,7 +4,11 @@
 
 ![Static dashboard preview showing review queue metrics by channel](dashboard-preview.svg)
 
-## Reproduce it
+## Run in Snowflake
+
+Use the [Snowflake SQL walkthrough](snowflake/README.md) to stage the same files, reproduce the joins and threshold results, and export the Power BI input from a sandbox warehouse. The local SQLite workflow below is unchanged.
+
+## Reproduce it with SQLite
 
 From the repository root with Python 3.10 or newer (no third-party packages):
 
