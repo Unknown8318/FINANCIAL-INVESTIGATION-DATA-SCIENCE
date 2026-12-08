@@ -30,6 +30,15 @@ Run these commands from the repository root in the VS Code PowerShell terminal. 
 - [ ] **Verify in GitHub.** Open or update the pull request with your feature branch as the source and `main` as the destination. Check that the latest commit and intended file changes are visible and that any required checks pass before merging. A push updates the branch; it does not merge the pull request or create a GitHub Release. After an approved merge, repeat the local `main` pull above and run the release checks against the merged version.
 
 Git reference: [fetch](https://git-scm.com/docs/git-fetch), [pull](https://git-scm.com/docs/git-pull), [push](https://git-scm.com/docs/git-push).
+## Git release checklist
+
+For PowerShell examples and explanations of each command, see the [Git command guide](GIT_COMMANDS.md).
+
+- [ ] Run `git status`. Save any local work before switching branches or pulling.
+- [ ] Run `git fetch origin` to inspect incoming commits. On a clean local `main`, run `git pull --ff-only origin main` to sync before branching or validating a merged release.
+- [ ] Make changes on a feature branch. Run the checks below and review what is staged before committing.
+- [ ] Push the feature branch, not `main`. Open or update its pull request and confirm the latest commit, intended files, and required checks on GitHub.
+- [ ] After merging, pull the updated `main` and run the verification again. If Git rejects a push or reports diverged history, stop and inspect rather than force-pushing or resetting.
 
 ## Local verification still required
 
