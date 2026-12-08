@@ -17,3 +17,7 @@
 Data: [shared data library](../../datasets/README.md). Case: [Operation Paper Trail](../../investigations/operation-paper-trail/README.md). Setup: [Getting started](../../GETTING_STARTED.md). Glossary: [key terms](../../knowledge-base/GLOSSARY.md).
 
 Example is instructional, not production software. See troubleshooting in the lesson.
+
+## Optional: Snowflake SQL
+
+After the local SQL lab, try the [Snowflake transaction-review lab](../../portfolio/transaction-review/snowflake/README.md). Load synthetic CSVs with a stage, practice joins and reporting queries, and reconcile the results with the SQLite version before exporting to Power BI. This extension requires your own authorized Snowflake sandbox; the Week 12 example remains local.

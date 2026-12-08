@@ -17,3 +17,7 @@
 Data: [shared data library](../../datasets/README.md). Case: [Operation Paper Trail](../../investigations/operation-paper-trail/README.md). Setup: [Getting started](../../GETTING_STARTED.md). Glossary: [key terms](../../knowledge-base/GLOSSARY.md).
 
 Example is instructional, not production software. See troubleshooting in the lesson.
+
+## Optional: interactive dashboard
+
+Try the [Streamlit transaction-review lab](../../portfolio/transaction-review/streamlit.md). Compare thresholds, filter by date/channel/sector, and explain how the denominator changes. Use only the bundled synthetic data.
