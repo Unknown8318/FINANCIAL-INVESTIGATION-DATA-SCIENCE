@@ -2,6 +2,16 @@
 
 Repository inspection confirmed that all 12 new module directories contain a README, lesson, example, exercises, assessment and learner submission README. Existing Week 1 practical scripts, terminology file and datasets were preserved byte-for-byte. The shared sample contains 1,200 unique transfer identifiers and 60 accounts; all transfer account references and positive amounts were checked. Chronological train/validation/test sets contain 727/233/240 rows and 54/19/19 positive synthetic labels, respectively.
 
+## Git release checklist
+
+For PowerShell examples and explanations of each command, see the [Git command guide](GIT_COMMANDS.md).
+
+- [ ] Run `git status`. Save any local work before switching branches or pulling.
+- [ ] Run `git fetch origin` to inspect incoming commits. On a clean local `main`, run `git pull --ff-only origin main` to sync before branching or validating a merged release.
+- [ ] Make changes on a feature branch. Run the checks below and review what is staged before committing.
+- [ ] Push the feature branch, not `main`. Open or update its pull request and confirm the latest commit, intended files, and required checks on GitHub.
+- [ ] After merging, pull the updated `main` and run the verification again. If Git rejects a push or reports diverged history, stop and inspect rather than force-pushing or resetting.
+
 ## Local verification still required
 
 Run from the repository root in an activated environment:
